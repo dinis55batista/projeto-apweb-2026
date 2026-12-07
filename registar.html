@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayTrade - Criar Conta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-100 min-h-screen text-gray-800 flex flex-col justify-between">
+
+    <!-- CABEÇALHO / BARRA DE NAVEGAÇÃO -->
+    <header class="bg-white border-b border-gray-200 shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-2 flex flex-col md:flex-row items-center justify-between gap-4">
+            
+            <div class="flex items-center space-x-3 w-full md:w-auto justify-between md:justify-start">
+                <a href="index.html" aria-label="Ir para a página inicial" class="flex items-center space-x-2">
+                    <img src="img/logo.jpg" alt="Logótipo PlayTrade" class="h-14 w-auto object-contain">
+                </a>
+                <div class="flex space-x-2 md:hidden">
+                    <a href="registar.html" class="bg-gray-900 text-white text-sm px-3 py-1.5 rounded font-medium text-blue-400" aria-current="page">Registar</a>
+                    <a href="login.html" class="border border-gray-300 text-sm px-3 py-1.5 rounded font-medium">Iniciar Sessão</a>
+                </div>
+            </div>
+
+            <!-- Barra de Pesquisa -->
+            <div class="w-full md:w-1/3 relative">
+                <label for="pesquisa-registar" class="sr-only">Pesquisar jogos</label>
+                <input type="text" id="pesquisa-registar" placeholder="Pesquisar jogos..." class="w-full bg-gray-100 border border-gray-300 rounded-lg py-1 pl-2 pr-10 text-base placeholder:text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+
+            <!-- Navegação Desktop -->
+            <nav class="hidden md:flex items-center space-x-6 text-base font-medium text-gray-600">
+                <a href="index.html" class="hover:text-blue-600 transition">Início</a>
+                <a href="consola.html" class="hover:text-blue-600 transition">Consolas</a>
+                <a href="adicionar.html" class="hover:text-blue-600 transition">Adicionar Jogo</a>
+                <a href="perfil.html" class="hover:text-blue-600 transition">Perfil</a>
+            </nav>
+
+            <div class="hidden md:flex items-center space-x-3">
+                <a href="registar.html" class="bg-gray-900 text-white text-base px-4 py-2 rounded-lg font-medium hover:bg-gray-800 transition ring-2 ring-blue-600" aria-current="page">Registar</a>
+                <a href="login.html" class="border border-gray-300 text-base px-4 py-2 rounded-lg font-medium hover:bg-gray-50 transition">Iniciar Sessão</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="max-w-7xl mx-auto px-4 py-10 flex-grow w-full flex items-center justify-center pb-20 md:pb-10">
+        <div class="bg-white border border-gray-200 rounded-xl p-6 sm:p-8 shadow-sm w-full max-w-md">
+            
+            <div class="text-center mb-6">
+                <div class="flex justify-center items-center w-full mb-3">
+                    <img src="img/logo.jpg" alt="" aria-hidden="true" class="h-16 w-auto object-contain mx-auto">
+                </div>
+                <h1 class="text-2xl font-bold text-gray-900">Criar Conta</h1>
+                <p class="text-xs text-gray-500 mt-1">Junte-se à comunidade PlayTrade e comece a trocar jogos físicos</p>
+            </div>
+
+            <!-- Formulário de Registo -->
+            <form action="perfil.html" method="GET" class="space-y-4">
+                <div>
+                    <label for="nome-completo" class="block text-xs font-semibold text-gray-700 mb-1">Nome Completo</label>
+                    <input type="text" id="nome-completo" name="nome" placeholder="ex: André Pina" required class="w-full bg-gray-50 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                </div>
+
+                <div>
+                    <label for="username" class="block text-xs font-semibold text-gray-700 mb-1">Nome de Utilizador</label>
+                    <input type="text" id="username" name="username" placeholder="ex: PinsGamer" required class="w-full bg-gray-50 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                </div>
+
+                <div>
+                    <label for="localizacao" class="block text-xs font-semibold text-gray-700 mb-1">Localidade (para trocas em mão)</label>
+                    <input type="text" id="localizacao" name="localizacao" placeholder="ex: Coimbra, Portugal" required class="w-full bg-gray-50 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                </div>
+
+                <div>
+                    <label for="email-registo" class="block text-xs font-semibold text-gray-700 mb-1">E-mail</label>
+                    <input type="email" id="email-registo" name="email" placeholder="ex: email@exemplo.pt" required class="w-full bg-gray-50 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                </div>
+
+                <div>
+                    <label for="password-registo" class="block text-xs font-semibold text-gray-700 mb-1">Palavra-passe</label>
+                    <input type="password" id="password-registo" name="password" placeholder="Mínimo 8 caracteres" minlength="8" required class="w-full bg-gray-50 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                </div>
+
+                <div>
+                    <label for="password-confirmar" class="block text-xs font-semibold text-gray-700 mb-1">Confirmar Palavra-passe</label>
+                    <input type="password" id="password-confirmar" name="password_confirmar" placeholder="Repita a palavra-passe" minlength="8" required class="w-full bg-gray-50 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                </div>
+
+                <div class="flex items-start pt-1">
+                    <input type="checkbox" id="termos" name="termos" required class="w-4 h-4 mt-0.5 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                    <label for="termos" class="ml-2 text-xs text-gray-600">Aceito as regras de troca da comunidade PlayTrade</label>
+                </div>
+
+                <button type="submit" class="w-full bg-blue-600 text-white font-medium text-sm py-2.5 rounded-lg hover:bg-blue-700 transition shadow-sm">Criar Conta</button>
+            </form>
+
+            <!-- Ligação para Login -->
+            <div class="mt-6 pt-4 border-t border-gray-100 text-center">
+                <p class="text-xs text-gray-500">
+                    Já tem conta? <a href="login.html" class="text-blue-600 font-semibold hover:underline">Inicie sessão aqui</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- MENU INFERIOR MOBILE -->
+    <nav class="md:hidden bg-white border-t border-gray-200 fixed bottom-0 left-0 right-0 py-4 px-6 flex justify-between items-center z-50 text-base font-medium text-gray-600 shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
+        <a href="index.html" class="hover:text-blue-600 flex flex-col items-center">Início</a>
+        <a href="consola.html" class="hover:text-blue-600 flex flex-col items-center">Consolas</a>
+        <a href="adicionar.html" class="hover:text-blue-600 flex flex-col items-center">Adicionar</a>
+        <a href="perfil.html" class="hover:text-blue-600 flex flex-col items-center">Perfil</a>
+    </nav>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-white border-t border-gray-200 mt-4 pt-4 pb-20 md:py-4 text-xs text-gray-500">
+        <div class="max-w-7xl mx-auto px-4 flex items-center justify-between gap-2">
+            <p>© 2026 PlayTrade</p>
+            <p>Projeto de Aplicações Web</p>
+        </div>
+    </footer>
+</body>
+</html>
